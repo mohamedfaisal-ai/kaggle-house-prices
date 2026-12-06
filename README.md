@@ -2,7 +2,6 @@
 
 Solution to the Kaggle **House Prices: Advanced Regression Techniques** competition.
 
-🏆 **Rank:** 183 / 4,349 (Top 4%)
 
 ---
 
